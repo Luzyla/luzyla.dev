@@ -95,7 +95,7 @@ export function Contacto() {
                 name="nombre"
                 value={formData.nombre}
                 onChange={handleChange}
-                placeholder="Nombre"
+                placeholder="Name"
                 className="campo-form"
                 required
               />
@@ -108,7 +108,7 @@ export function Contacto() {
                 name="email"
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="tu@email.com"
+                placeholder="name@email.com"
                 className="campo-form"
                 required
               />

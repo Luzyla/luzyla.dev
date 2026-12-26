@@ -54,7 +54,7 @@ const initProjectList = [
   },
   {
     id: 7,
-    link: "https://game-rps.luzyla.dev/",
+    link: "https://rockpapersissors.luzyla.dev/",
     dataName: "js",
     imageUrl: "./images/hands-play.svg",
     altText: "Rock, Paper, Scissors Game",
@@ -97,26 +97,25 @@ const initProjectList = [
     link: "https://sentinel-luzyladev.vercel.app/",
     dataName: "react",
     imageUrl: "./images/projects/Sentinell.svg",
-    altText: "Sentinell",
-    txtContent: "Sentinell",
-  }
- 
+    altText: "Sentinel",
+    txtContent: "Sentinel",
+  },
 ];
 
 export function Proyectos() {
   const [projectList, setProjectList] = useState(initProjectList);
-  const [activeCategory, setActiveCategory] = useState('all');
+  const [activeCategory, setActiveCategory] = useState("all");
 
   const handleSortProjectList = (dataName) => {
     if (dataName === "all") {
       setProjectList([...initProjectList]);
-      setActiveCategory(dataName)
+      setActiveCategory(dataName);
     } else {
       const filteredArray = [...initProjectList].filter(
-        (project) => project.dataName === dataName
+        (project) => project.dataName === dataName,
       );
       setProjectList(filteredArray);
-      setActiveCategory(dataName)
+      setActiveCategory(dataName);
     }
   };
 
@@ -124,7 +123,10 @@ export function Proyectos() {
     <section className="seccion-proyectos" id="a-proyectos">
       <h2 className="h2-proyectos">Projects</h2>
 
-      <SorterBar onSort={handleSortProjectList} activeCategory={activeCategory} />
+      <SorterBar
+        onSort={handleSortProjectList}
+        activeCategory={activeCategory}
+      />
 
       <div className="contenedor-proyectos">
         {projectList.map((project) => (

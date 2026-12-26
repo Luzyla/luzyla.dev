@@ -23,8 +23,8 @@ const skillSet = [
     cardClass: "skills",
     imgClass: "img-skills",
     url: "../images/logos/sass.svg",
-    altTxt: "Saas",
-    txtContent: "Saas",
+    altTxt: "Sass",
+    txtContent: "Sass",
   },
   {
     id: 4,
@@ -47,8 +47,16 @@ const skillSet = [
     cardClass: "skills",
     imgClass: "img-skills",
     url: "../images/logos/typescript.png",
-    altTxt: "React",
+    altTxt: "TypeScript",
     txtContent: "TypeScript",
+  },
+  {
+    id: 15,
+    cardClass: "skills",
+    imgClass: "img-skills",
+    url: "../images/logos/next-js.svg",
+    altTxt: "Next.js",
+    txtContent: "Next.js",
   },
   {
     id: 6,
@@ -90,14 +98,14 @@ const skillSet = [
     altTxt: "Web Domains",
     txtContent: "Web Domains",
   },
- 
+
   {
     id: 11,
     cardClass: "skills",
     imgClass: "img-skills logos-skills",
     url: "../images/logos/hosting.png",
-    altTxt: "Hosting web",
-    txtContent: "Hosting web",
+    altTxt: "Web hosting",
+    txtContent: "Web hosting",
   },
   {
     id: 12,

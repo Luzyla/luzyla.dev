@@ -2,6 +2,7 @@ import React from "react";
 import { ButtonLink } from "../ButtonLink";
 import { Image } from "../Image";
 import { SocialMediaIcons } from "../SocialMediaIcons";
+import { Link } from "../Link";
 
 export function Hola() {
   return (
@@ -11,10 +12,16 @@ export function Hola() {
           <h3>Hello! I am</h3>
           <h1>Lucila Di Lorenzo</h1>
           <p className="p-hola">
-            A FrontEnd Developer, Scrum Master, and naturally curious!
+            Software Engineer, Co-founder of{" "}
+            <Link url="https://matecrew.com/" target="_blank">
+              Mate Crew
+            </Link>
+            , and naturally curious!
           </p>
           <p className="p-hola p-hello2">
-            Leveraging a scientific background, I craft intuitive and performant web solutions with React, TypeScript, and modern UI architectures. 
+            With a scientific background and 6+ years of experience, I build
+            websites and systems that scale, and I hack the bottlenecks along
+            the way.
           </p>
 
           <ul className="button-section">
@@ -34,7 +41,6 @@ export function Hola() {
             txtAlt="Avatar Luzyla.dev"
           ></Image>
         </picture>
-        
       </div>
     </section>
   );

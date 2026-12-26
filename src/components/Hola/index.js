@@ -13,7 +13,11 @@ export function Hola() {
           <h1>Lucila Di Lorenzo</h1>
           <p className="p-hola">
             Software Engineer, Co-founder of{" "}
-            <Link url="https://matecrew.com/" target="_blank">
+            <Link
+              url="https://matecrew.com/"
+              target="_blank"
+              className="p-hola"
+            >
               Mate Crew
             </Link>
             , and naturally curious!
